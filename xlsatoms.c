@@ -172,7 +172,7 @@ strtoatom(char *s, xcb_atom_t *atom)
 	return 1;
     }
 
-    *atom = value;
+    *atom = (xcb_atom_t) value;
     return 0;
 }
 
@@ -241,7 +241,7 @@ say_batch(xcb_connection_t *c, const char *format, xcb_get_atom_name_cookie_t *c
     int done = 0;
 
     for (i = 0; i < count; i++)
-	cookie[i] = xcb_get_atom_name(c, i + low);
+	cookie[i] = xcb_get_atom_name(c, (xcb_atom_t)i + low);
 
     for (i = 0; i < count; i++) {
 	xcb_get_atom_name_reply_t *r;
