@@ -132,6 +132,15 @@ main(int argc, char *argv[])
 			exit(EXIT_SUCCESS);
 		    }
 		    goto unknown;
+		  case '-':
+		    if (strcmp(arg, "--help") == 0) {
+			usage (NULL, EXIT_SUCCESS);
+		    }
+		    else if (strcmp(arg, "--version") == 0) {
+			puts(PACKAGE_STRING);
+			exit(EXIT_SUCCESS);
+		    }
+		    goto unknown;
 		}
 	    }
 	  unknown:
