@@ -23,7 +23,7 @@ dnl Process this file with autoconf to create configure.
 
 # Initialize Autoconf
 AC_PREREQ([2.60])
-AC_INIT(xlsatoms, [1.1.4],
+AC_INIT(xlsatoms, [1.1.5],
 	[https://gitlab.freedesktop.org/xorg/app/xlsatoms/-/issues],
 	xlsatoms)
 AC_CONFIG_SRCDIR([Makefile.am])

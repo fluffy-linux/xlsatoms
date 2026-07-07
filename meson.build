@@ -25,7 +25,7 @@
 project(
   'xlsatoms',
   'c',
-  version: '1.1.4',
+  version: '1.1.5',
   license: 'MIT-open-group',
   license_files: 'COPYING',
   meson_version: '>= 1.1.0',
